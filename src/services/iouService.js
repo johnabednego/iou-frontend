@@ -68,6 +68,8 @@ export const getIfsVoucherEditing = () => api.get('/settings/ifs-voucher-editing
 export const setIfsVoucherEditing = (enabled) => api.put('/settings/ifs-voucher-editing', { enabled });
 export const getInactivityTimeout = () => api.get('/settings/inactivity-timeout');
 export const setInactivityTimeout = (timeout_minutes) => api.put('/settings/inactivity-timeout', { timeout_minutes });
+export const getReminderExclusions = () => api.get('/settings/reminder-exclusions');
+export const setReminderExclusions = (excluded_emails) => api.put('/settings/reminder-exclusions', { excluded_emails });
 
 // IFS Voucher editing & cancellation
 export const updateIOUIfsVoucher = (id, ifs_voucher_number) => api.put(`/ious/${id}/ifs-voucher`, { ifs_voucher_number });
